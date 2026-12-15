@@ -1,0 +1,7 @@
+34439161 -rw-r-----. 2 root root  0 Dec 15 15:19 /root/samplebackup
+67169094 lrwxrwxrwx. 1 root root 18 Dec 15 15:20 /root/softsample -> /etc/sample.config
+34439161 -rw-r-----. 2 root root  0 Dec 15 15:19 /etc/sample.config
+34439161 -rw-r-----. 2 root root  0 Dec 15 15:19 /root/samplebackup
+67169094 lrwxrwxrwx. 1 root root 18 Dec 15 15:20 /root/softsample -> /etc/sample.config
+-rw-r----- root/root        31 2026-12-15 15:25 ./architecture.txt
+-rw-rw-r-- root/sales       24 2026-12-15 15:25 ./sales.txt

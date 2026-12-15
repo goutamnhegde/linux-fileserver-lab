@@ -1,0 +1,14 @@
+   Static hostname: server-1
+         Icon name: computer-vm
+           Chassis: vm
+        Machine ID: 8f7cad36846f5e4a8e6046c457cf513c
+           Boot ID: 2073b44b2ed54476be6d35387dd65209
+    Virtualization: kvm
+  Operating System: Red Hat Enterprise Linux Server 7.5 (Maipo)
+       CPE OS Name: cpe:/o:redhat:enterprise_linux:7.5:GA:server
+            Kernel: Linux 3.10.0-862.el7.x86_64
+      Architecture: x86-64
+2: enp0s3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP group default qlen 1000
+    link/ether 08:00:27:84:65:90 brd ff:ff:ff:ff:ff:ff
+    inet 172.16.15.24/8 brd 172.255.255.255 scope global enp0s3
+       valid_lft forever preferred_lft forever
